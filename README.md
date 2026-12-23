@@ -1,5 +1,7 @@
 # TitipO Infra DevOps — Divisi TitipO (Community Commerce)
 
+> **Core bisnis TitipO:** TitipO menghubungkan ibu rumah tangga dan siapa pun yang memasak di rumah dengan pedagang keliling yang mereka sukai dan percaya, untuk menitipkan belanjaan. [Selengkapnya](https://github.com/Coding-Skuy/TitipO-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 > CI, build, deploy, dan runbook TitipO. DB `titipo` terpisah dari `lumbung`.
 > TownHall: [TitipO-TownHall](https://github.com/Coding-Skuy/TitipO-TownHall).
 > Kontrak auth: [Lumbung-TownHall](https://github.com/Coding-Skuy/Lumbung-TownHall), detail `titipo-backend-service/docs/auth.md`.
